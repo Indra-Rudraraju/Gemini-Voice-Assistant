@@ -48,4 +48,4 @@ Add a wake word such as "Hey Jarvis".
 
 ## Author
 
-Indrasri Gopal Varma
+Indrasri Gopal Varma Rudraraju
