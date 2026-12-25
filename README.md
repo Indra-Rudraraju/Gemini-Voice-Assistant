@@ -1,6 +1,6 @@
 # 🎙️ Gemini Voice Assistant
 
-A Jarvis-style voice assistant built in Python. Ask a question out loud, and it gets an answer from Google Gemini and speaks it back to you.
+A voice assistant built in Python. Ask a question out loud, and it gets an answer from Google Gemini and speaks it back to you.
 
 ## How it works
 
@@ -41,10 +41,6 @@ To type instead of speaking, set `use_mic=False` in the last cell.
 ## Privacy
 
 Your recorded speech is sent to Google's Speech API, and the resulting text is sent to Gemini.
-
-## Next step
-
-Add a wake word such as "Hey Jarvis".
 
 ## Author
 
